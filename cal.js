@@ -8,4 +8,7 @@ function substract(a,b,c) {
     const d = c-a;
     console.log(d);
 }
-
+function multiply(a,b) {
+    const d = a*b;
+    console.log(d);
+}
